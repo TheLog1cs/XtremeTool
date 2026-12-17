@@ -1,5 +1,4 @@
-# XtremeTool
-Windows process monitor &amp; autorun manager
+
 <p align="center">
   <img src="banner.png" alt="XtremeTool Banner" width="420">
 </p>
