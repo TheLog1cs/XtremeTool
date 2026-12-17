@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="banner.png" alt="XtremeTool Banner" width="420">
+  <img src="gitXT.jpeg" alt="XtremeTool Banner" width="420">
 </p>
 
 <h1 align="center">XtremeTool</h1>
