@@ -1,7 +1,4 @@
-
-<p align="center">
-  <img src="gitXT.jpeg" alt="XtremeTool Banner" width="420">
-</p>
+![XtremeTool Banner](gitXT.jpeg)
 
 <h1 align="center">XtremeTool</h1>
 
